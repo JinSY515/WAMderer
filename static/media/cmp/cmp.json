@@ -2,36 +2,121 @@
  {
   "id": "01",
   "baseline": "Aether",
-  "dom": "Synthetic"
+  "dom": "Real",
+  "scene": "A23"
  },
  {
   "id": "02",
-  "baseline": "NoMaD + DeepVerse",
-  "dom": "Synthetic"
+  "baseline": "NoMaD + NWM",
+  "dom": "Real",
+  "scene": "A23"
  },
  {
   "id": "03",
-  "baseline": "NoMaD + LingBot-World",
-  "dom": "Synthetic"
+  "baseline": "NoMaD + DeepVerse",
+  "dom": "Real",
+  "scene": "A23"
  },
  {
   "id": "04",
-  "baseline": "NoMaD + DeepVerse",
-  "dom": "Synthetic"
+  "baseline": "NoMaD + LingBot-World",
+  "dom": "Real",
+  "scene": "A23"
  },
  {
   "id": "05",
-  "baseline": "Aether",
-  "dom": "Real"
+  "baseline": "NoMaD + EgoWM",
+  "dom": "Real",
+  "scene": "A23"
  },
  {
   "id": "06",
-  "baseline": "NoMaD + NWM",
-  "dom": "Real"
+  "baseline": "Aether",
+  "dom": "Real",
+  "scene": "C11"
  },
  {
   "id": "07",
+  "baseline": "NoMaD + NWM",
+  "dom": "Real",
+  "scene": "C11"
+ },
+ {
+  "id": "08",
   "baseline": "NoMaD + DeepVerse",
-  "dom": "Real"
+  "dom": "Real",
+  "scene": "C11"
+ },
+ {
+  "id": "09",
+  "baseline": "NoMaD + LingBot-World",
+  "dom": "Real",
+  "scene": "C11"
+ },
+ {
+  "id": "10",
+  "baseline": "NoMaD + EgoWM",
+  "dom": "Real",
+  "scene": "C11"
+ },
+ {
+  "id": "11",
+  "baseline": "Aether",
+  "dom": "Synthetic",
+  "scene": "v15"
+ },
+ {
+  "id": "12",
+  "baseline": "NoMaD + NWM",
+  "dom": "Synthetic",
+  "scene": "v15"
+ },
+ {
+  "id": "13",
+  "baseline": "NoMaD + DeepVerse",
+  "dom": "Synthetic",
+  "scene": "v15"
+ },
+ {
+  "id": "14",
+  "baseline": "NoMaD + LingBot-World",
+  "dom": "Synthetic",
+  "scene": "v15"
+ },
+ {
+  "id": "15",
+  "baseline": "NoMaD + EgoWM",
+  "dom": "Synthetic",
+  "scene": "v15"
+ },
+ {
+  "id": "16",
+  "baseline": "Aether",
+  "dom": "Synthetic",
+  "scene": "v11"
+ },
+ {
+  "id": "17",
+  "baseline": "NoMaD + NWM",
+  "dom": "Synthetic",
+  "scene": "v11"
+ },
+ {
+  "id": "18",
+  "baseline": "NoMaD + DeepVerse",
+  "dom": "Synthetic",
+  "scene": "v11"
+ },
+ {
+  "id": "19",
+  "baseline": "NoMaD + LingBot-World",
+  "dom": "Synthetic",
+  "scene": "v11"
+ },
+ {
+  "id": "20",
+  "baseline": "NoMaD + EgoWM",
+  "dom": "Synthetic",
+  "scene": "v11"
  }
 ]
