@@ -207,15 +207,16 @@
   .affil { font-size:.98rem; }
   .link-block .button { border-radius:999px; font-weight:600; font-size:.95rem; padding:0 1.25rem; height:2.6rem; background:var(--surface);
                         color:var(--ink); border:1px solid var(--line); box-shadow:0 1px 2px rgba(23,20,31,.05); transition:all .15s; }
-  .link-block .button:hover { border-color:var(--ours); color:var(--ours); transform:translateY(-1px); box-shadow:0 6px 18px rgba(112,72,200,.16); }
+  .link-block .button:hover { background:var(--surface); border-color:var(--ours); color:var(--ours); transform:translateY(-1px); box-shadow:0 6px 18px rgba(112,72,200,.16); }
   .link-block .button:first-child { background:var(--ink); color:#fff; border-color:var(--ink); }
   .link-block .button:first-child:hover { background:var(--ours); border-color:var(--ours); color:#fff; }
   .link-block .button .icon { color:inherit; }
   .link-block .button.soon, .link-block .button.soon:first-child { cursor:default; background:var(--surface); color:#9a94aa; border-color:var(--line);
                                                                    box-shadow:none; transform:none; }
-  .link-block .button.soon small { font-size:.68rem; font-weight:600; text-transform:uppercase; letter-spacing:.06em; margin-left:.45rem;
+  .link-block .button.soon small, .link-block .button.soon-link small { font-size:.68rem; font-weight:600; text-transform:uppercase; letter-spacing:.06em; margin-left:.45rem;
                                    padding:.05rem .45rem; border-radius:999px; background:var(--ours-soft); color:var(--ours); }
-  .link-block .button:not(.soon):first-of-type { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .link-block .button.cta { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .link-block .button.cta:hover { background:var(--ours); border-color:var(--ours); color:#fff; }
   /* sections */
   .section { padding-top:5.2rem !important; padding-bottom:0; }
   .eyebrow { display:flex; align-items:center; gap:.6rem; font-size:.8rem; font-weight:600; letter-spacing:.14em; text-transform:uppercase;
@@ -297,7 +298,7 @@
       <div class="affil"><sup>1</sup>KAIST AI &nbsp;&nbsp; <sup>2</sup>NAVER Labs</div>
       <div class="eq"><sup>&dagger;</sup>Co-corresponding authors</div>
       
-      <div class="link-block" style="margin-top:1rem"><span class="button is-dark is-rounded soon" aria-disabled="true" title="coming soon"><span class="icon"><i class="fas fa-file-pdf"></i></span><span>Paper</span><small>soon</small></span><span class="button is-dark is-rounded soon" aria-disabled="true" title="coming soon"><span class="icon"><i class="ai ai-arxiv"></i></span><span>arXiv</span><small>soon</small></span><span class="button is-dark is-rounded soon" aria-disabled="true" title="coming soon"><span class="icon"><i class="fab fa-github"></i></span><span>Code</span><small>soon</small></span><a class="button is-dark is-rounded" href="demo.html"><span class="icon"><i class="fas fa-cube"></i></span><span>Demo</span></a><span class="button is-dark is-rounded soon" aria-disabled="true" title="coming soon"><span class="icon"><i class="fas fa-wand-magic-sparkles"></i></span><span>Interactive demo</span><small>soon</small></span></div>
+      <div class="link-block" style="margin-top:1rem"><span class="button is-dark is-rounded soon" aria-disabled="true" title="coming soon"><span class="icon"><i class="fas fa-file-pdf"></i></span><span>Paper</span><small>soon</small></span><span class="button is-dark is-rounded soon" aria-disabled="true" title="coming soon"><span class="icon"><i class="ai ai-arxiv"></i></span><span>arXiv</span><small>soon</small></span><a class="button is-dark is-rounded soon-link" href="https://github.com/cvlab-kaist/WAMderer" target="_blank" rel="noopener"><span class="icon"><i class="fab fa-github"></i></span><span>Code</span><small>soon</small></a><a class="button is-dark is-rounded cta" href="demo.html"><span class="icon"><i class="fas fa-cube"></i></span><span>Demo</span></a><span class="button is-dark is-rounded soon" aria-disabled="true" title="coming soon"><span class="icon"><i class="fas fa-wand-magic-sparkles"></i></span><span>Interactive demo</span><small>soon</small></span></div>
     </div>
     <div class="container" style="max-width:1120px">
 <div class="hv" id="hv" data-id="S19" data-bin="static/media/hero/S19.bin?v=9749006d" data-back="6.5" data-high="4.8" data-ahead="7">
