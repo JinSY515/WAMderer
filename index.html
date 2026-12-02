@@ -284,6 +284,7 @@
   .vlabels span { display:flex; align-items:center; justify-content:center; line-height:1.3; }
   @media (max-width: 1280px) { .toc { background:rgba(251,250,255,.92); } }
 </style>
+<link rel="stylesheet" href="static/hero3d/hero3d.css?v=fe55240c">
 </head>
 <body id="top">
 <nav class="toc" id="toc" aria-label="Contents"><a class="toc-item" href="#overview-video" data-sid="overview-video"><span class="toc-dot" aria-hidden="true"></span><span class="toc-label">Overview</span></a><a class="toc-item" href="#abstract" data-sid="abstract"><span class="toc-dot" aria-hidden="true"></span><span class="toc-label">Abstract</span></a><a class="toc-item" href="#motivation" data-sid="motivation"><span class="toc-dot" aria-hidden="true"></span><span class="toc-label">Motivation</span></a><a class="toc-item" href="#traversals" data-sid="traversals"><span class="toc-dot" aria-hidden="true"></span><span class="toc-label">Results</span></a><a class="toc-item" href="#rollouts" data-sid="rollouts"><span class="toc-dot" aria-hidden="true"></span><span class="toc-label">Long Horizon</span></a><a class="toc-item" href="#baselines" data-sid="baselines"><span class="toc-dot" aria-hidden="true"></span><span class="toc-label">Comparisons</span></a><a class="toc-item" href="#coherence" data-sid="coherence"><span class="toc-dot" aria-hidden="true"></span><span class="toc-label">Coherence</span></a><a class="toc-item" href="#method" data-sid="method"><span class="toc-dot" aria-hidden="true"></span><span class="toc-label">Method</span></a><a class="toc-item" href="#goal" data-sid="goal"><span class="toc-dot" aria-hidden="true"></span><span class="toc-label">Goal Conditioning</span></a><a class="toc-item" href="#camctl" data-sid="camctl"><span class="toc-dot" aria-hidden="true"></span><span class="toc-label">Camera Control</span></a><a class="toc-item" href="#general" data-sid="general"><span class="toc-dot" aria-hidden="true"></span><span class="toc-label">Generalization</span></a><a class="toc-item" href="#quantitative" data-sid="quantitative"><span class="toc-dot" aria-hidden="true"></span><span class="toc-label">Quantitative</span></a><a class="toc-item" href="#bibtex" data-sid="bibtex"><span class="toc-dot" aria-hidden="true"></span><span class="toc-label">Citation</span></a></nav>
@@ -298,6 +299,24 @@
       
       <div class="link-block" style="margin-top:1rem"><span class="button is-dark is-rounded soon" aria-disabled="true" title="coming soon"><span class="icon"><i class="fas fa-file-pdf"></i></span><span>Paper</span><small>soon</small></span><span class="button is-dark is-rounded soon" aria-disabled="true" title="coming soon"><span class="icon"><i class="ai ai-arxiv"></i></span><span>arXiv</span><small>soon</small></span><span class="button is-dark is-rounded soon" aria-disabled="true" title="coming soon"><span class="icon"><i class="fab fa-github"></i></span><span>Code</span><small>soon</small></span><a class="button is-dark is-rounded" href="demo.html"><span class="icon"><i class="fas fa-cube"></i></span><span>Demo</span></a><span class="button is-dark is-rounded soon" aria-disabled="true" title="coming soon"><span class="icon"><i class="fas fa-wand-magic-sparkles"></i></span><span>Interactive demo</span><small>soon</small></span></div>
     </div>
+    <div class="container" style="max-width:1120px">
+<div class="hv" id="hv" data-id="S19" data-bin="static/media/hero/S19.bin?v=9749006d" data-back="6.5" data-high="4.8" data-ahead="7">
+  <div class="hv-stage">
+    <img class="hv-poster" src="static/media/hero/hero_poster.jpg?v=a68dad24" alt=""><div class="hv-3d"></div>
+    <div class="hv-tag">where to move + what to see, generated together</div>
+    <div class="hv-hint">drag to orbit</div>
+    <div class="hv-bar"><button class="hv-play paused" aria-label="play / pause"></button><div class="hv-prog" title="seek"><i></i></div>
+      <button class="hv-reset" hidden>auto camera</button></div>
+  </div>
+  <div class="hv-side">
+    <div class="hv-goal">goal <b class="hv-goaln">1</b><small>/ 4</small></div>
+    <video class="hv-vid" muted playsinline preload="auto" poster="demo/media/S19.jpg" src="demo/media/S19.mp4"></video>
+    <div class="hv-gs"><i class="hv-g" title="goal 1"></i><i class="hv-g" title="goal 2"></i><i class="hv-g" title="goal 3"></i><i class="hv-g" title="goal 4"></i></div>
+    <div class="hv-cap">Generated view and the four goal images. The 3D is lifted only from WAMderer's own predicted depth and
+      camera, along its predicted path (one colour per goal).</div>
+    <a class="hv-demo" href="demo.html">Open the full 3D demo &rarr;</a>
+  </div>
+</div></div>
   </div>
 </section>
 <section class="section pt-0">
@@ -741,5 +760,6 @@ document.querySelectorAll('figure.pfig img').forEach(img => {
   else img.addEventListener('error', () => toPdf(img));
 });
 </script>
+<script src="static/hero3d/hero3d.js?v=31284b37" defer></script>
 </body>
 </html>
